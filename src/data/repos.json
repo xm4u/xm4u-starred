@@ -9,7 +9,7 @@
       "html_url": "https://github.com/0x4m4/hexstrike-ai",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
-      "stars": 14322,
+      "stars": 14346,
       "topics": [
         "0x4m4",
         "ai",
@@ -51,7 +51,7 @@
       "html_url": "https://github.com/0xGF/boneyard",
       "description": "Auto generated skeleton loading framework",
       "language": "TypeScript",
-      "stars": 7627,
+      "stars": 7625,
       "topics": [],
       "pushed_at": "2026-08-31T14:49:53Z",
       "starred_at": "2026-10-15T20:26:29Z",
@@ -71,7 +71,7 @@
       "html_url": "https://github.com/Aarav2709/Morrow",
       "description": "Morrow is an open source, privacy first, offline workspace note taking app, presented as an alternative to Notion, and other apps!",
       "language": "TypeScript",
-      "stars": 333,
+      "stars": 335,
       "topics": [
         "kotlin",
         "react",
@@ -96,7 +96,7 @@
       "html_url": "https://github.com/achillean/shodan-python",
       "description": "The official Python library for Shodan",
       "language": "Python",
-      "stars": 3544,
+      "stars": 3547,
       "topics": [],
       "pushed_at": "2024-08-05T13:11:50Z",
       "starred_at": "2026-10-28T11:05:42Z",
@@ -117,7 +117,7 @@
       "html_url": "https://github.com/addyosmani/agent-skills",
       "description": "Production-grade engineering skills for AI coding agents.",
       "language": "JavaScript",
-      "stars": 123764,
+      "stars": 123978,
       "topics": [
         "agent-skills",
         "antigravity",
@@ -144,7 +144,7 @@
       "html_url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
-      "stars": 320109,
+      "stars": 320821,
       "topics": [
         "ai-agents",
         "anthropic",
@@ -155,7 +155,7 @@
         "mcp",
         "productivity"
       ],
-      "pushed_at": "2026-12-07T20:54:38Z",
+      "pushed_at": "2026-12-10T04:25:46Z",
       "starred_at": "2026-10-15T21:06:07Z",
       "archived": false,
       "fork": false,
@@ -173,7 +173,7 @@
       "html_url": "https://github.com/ai-job-search-dev/ai-job-search",
       "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
       "language": "Python",
-      "stars": 75230,
+      "stars": 75400,
       "topics": [
         "ai",
         "ai-agents",
@@ -206,7 +206,7 @@
       "html_url": "https://github.com/amosblomqvist/pi-interactive-subagents",
       "description": "Interactive subagents running in tmux panes.",
       "language": "TypeScript",
-      "stars": 189,
+      "stars": 190,
       "topics": [],
       "pushed_at": "2026-08-24T23:21:26Z",
       "starred_at": "2026-10-18T23:49:52Z",
@@ -227,7 +227,7 @@
       "html_url": "https://github.com/AppFlowy-IO/AppFlowy",
       "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "language": "Dart",
-      "stars": 80182,
+      "stars": 80236,
       "topics": [
         "blog",
         "confluence-alternative",
@@ -258,7 +258,7 @@
       "html_url": "https://github.com/architecture-decision-record/architecture-decision-record",
       "description": "Architecture decision record (ADR) examples for software planning, IT leadership, and template documentation",
       "language": "CSS",
-      "stars": 17617,
+      "stars": 17630,
       "topics": [
         "adr",
         "architecture-decision-record",
@@ -310,7 +310,7 @@
         "vue",
         "yjs"
       ],
-      "pushed_at": "2026-12-09T12:43:21Z",
+      "pushed_at": "2026-12-10T19:36:05Z",
       "starred_at": "2026-10-26T11:35:08Z",
       "archived": false,
       "fork": false,
@@ -329,7 +329,7 @@
       "html_url": "https://github.com/arxhr007/Aliens_eye",
       "description": "AI powered OSINT engine to discover and map  7,700+ social media identities across the web",
       "language": "Python",
-      "stars": 5140,
+      "stars": 5161,
       "topics": [
         "account-enumeration",
         "cli",
@@ -364,7 +364,7 @@
       "html_url": "https://github.com/avelino/awesome-go",
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
-      "stars": 198642,
+      "stars": 198822,
       "topics": [
         "awesome",
         "awesome-list",
@@ -373,7 +373,7 @@
         "golang-library",
         "hacktoberfest"
       ],
-      "pushed_at": "2026-12-09T13:26:28Z",
+      "pushed_at": "2026-12-10T14:02:14Z",
       "starred_at": "2026-10-15T20:57:36Z",
       "archived": false,
       "fork": false,
@@ -433,7 +433,7 @@
       "html_url": "https://github.com/ayghri/i-have-adhd",
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "language": "Python",
-      "stars": 65744,
+      "stars": 65963,
       "topics": [
         "adhd",
         "claude-",
@@ -442,7 +442,7 @@
         "developer-tools",
         "productivity"
       ],
-      "pushed_at": "2026-12-09T00:07:17Z",
+      "pushed_at": "2026-12-10T06:09:59Z",
       "starred_at": "2026-10-31T00:46:47Z",
       "archived": false,
       "fork": false,
@@ -460,7 +460,7 @@
       "html_url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 35552,
+      "stars": 36397,
       "topics": [
         "ai",
         "ai-agents",
@@ -483,7 +483,7 @@
         "sqlite",
         "typescript"
       ],
-      "pushed_at": "2026-12-08T02:33:57Z",
+      "pushed_at": "2026-12-10T20:15:27Z",
       "starred_at": "2026-10-28T11:00:34Z",
       "archived": false,
       "fork": false,
@@ -501,7 +501,7 @@
       "html_url": "https://github.com/bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
-      "stars": 86310,
+      "stars": 86347,
       "topics": [
         "agent",
         "agentic",
@@ -522,7 +522,7 @@
         "superagent",
         "typescript"
       ],
-      "pushed_at": "2026-12-09T08:24:36Z",
+      "pushed_at": "2026-12-10T15:55:27Z",
       "starred_at": "2026-08-01T22:41:44Z",
       "archived": false,
       "fork": false,
@@ -566,7 +566,7 @@
       "html_url": "https://github.com/calcom/cal.diy",
       "description": "Scheduling infrastructure for absolutely everyone.",
       "language": "TypeScript",
-      "stars": 50707,
+      "stars": 50734,
       "topics": [
         "next-auth",
         "nextjs",
@@ -596,7 +596,7 @@
       "html_url": "https://github.com/CapSoftware/Cap",
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
-      "stars": 26139,
+      "stars": 26190,
       "topics": [
         "app",
         "cap",
@@ -619,7 +619,7 @@
         "typescript",
         "vite"
       ],
-      "pushed_at": "2026-12-09T18:48:11Z",
+      "pushed_at": "2026-12-10T20:48:44Z",
       "starred_at": "2026-11-15T12:16:02Z",
       "archived": false,
       "fork": false,
@@ -635,7 +635,7 @@
       "html_url": "https://github.com/caru-ini/stack-diagram",
       "description": "Agent skill: describe your stack in a sentence, get an architecture diagram with official logos",
       "language": "TypeScript",
-      "stars": 3174,
+      "stars": 3191,
       "topics": [
         "agent-skills",
         "architecture-diagram",
@@ -646,7 +646,7 @@
         "system-architecture",
         "tech-stack"
       ],
-      "pushed_at": "2026-11-24T05:26:39Z",
+      "pushed_at": "2026-12-10T09:00:49Z",
       "starred_at": "2026-11-02T22:03:48Z",
       "archived": false,
       "fork": false,
@@ -662,7 +662,7 @@
       "html_url": "https://github.com/chatwoot/chatwoot",
       "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
       "language": "Ruby",
-      "stars": 41223,
+      "stars": 41254,
       "topics": [
         "actioncable",
         "chat-widget",
@@ -684,7 +684,7 @@
         "whatsapp",
         "zendesk"
       ],
-      "pushed_at": "2026-12-09T16:02:21Z",
+      "pushed_at": "2026-12-10T17:33:37Z",
       "starred_at": "2026-11-15T12:15:41Z",
       "archived": false,
       "fork": false,
@@ -700,9 +700,9 @@
       "html_url": "https://github.com/cloudflare/security-audit-skill",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
-      "stars": 83562,
+      "stars": 84164,
       "topics": [],
-      "pushed_at": "2026-09-14T19:29:02Z",
+      "pushed_at": "2026-12-09T20:51:48Z",
       "starred_at": "2026-10-28T11:05:01Z",
       "archived": false,
       "fork": false,
@@ -721,7 +721,7 @@
       "html_url": "https://github.com/codecrafters-io/build-your-own-x",
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "language": "Markdown",
-      "stars": 568328,
+      "stars": 568523,
       "topics": [
         "awesome-list",
         "free",
@@ -748,7 +748,7 @@
       "html_url": "https://github.com/CoreBunch/Instatic",
       "description": "The open-source alternative to Webflow, Framer and WordPress. Agentic self-hosted visual CMS outputting clean static pages. Users, roles, plugins, content, database, it's all there. ",
       "language": "TypeScript",
-      "stars": 9191,
+      "stars": 9193,
       "topics": [
         "cms",
         "css",
@@ -757,7 +757,7 @@
         "static",
         "website"
       ],
-      "pushed_at": "2026-11-27T21:59:53Z",
+      "pushed_at": "2026-12-10T15:57:59Z",
       "starred_at": "2026-07-25T14:28:23Z",
       "archived": false,
       "fork": false,
@@ -775,7 +775,7 @@
       "html_url": "https://github.com/D4Vinci/Scrapling",
       "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
       "language": "Python",
-      "stars": 108699,
+      "stars": 108910,
       "topics": [
         "ai",
         "ai-scraping",
@@ -814,7 +814,7 @@
       "html_url": "https://github.com/DavidHDev/canvas-ui",
       "description": "A library of creative canvas components. Real HTML with WebGL effects running over it. React, Vue, Svelte, vanilla.",
       "language": "TypeScript",
-      "stars": 5862,
+      "stars": 5874,
       "topics": [
         "animation",
         "canvas",
@@ -855,7 +855,7 @@
       "html_url": "https://github.com/debpalash/VoiceStudio",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
-      "stars": 125123,
+      "stars": 125637,
       "topics": [
         "ai",
         "audiobook",
@@ -877,7 +877,7 @@
         "voicestudio",
         "workflow"
       ],
-      "pushed_at": "2026-12-09T18:37:15Z",
+      "pushed_at": "2026-12-10T17:23:19Z",
       "starred_at": "2026-10-15T20:27:17Z",
       "archived": false,
       "fork": false,
@@ -896,9 +896,9 @@
       "html_url": "https://github.com/deepseek-ai/DeepInfer",
       "description": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
       "language": "Python",
-      "stars": 27950,
+      "stars": 27977,
       "topics": [],
-      "pushed_at": "2026-12-02T03:30:57Z",
+      "pushed_at": "2026-12-10T03:53:47Z",
       "starred_at": "2026-10-28T11:00:51Z",
       "archived": false,
       "fork": false,
@@ -942,7 +942,7 @@
         "blockchain",
         "identity"
       ],
-      "pushed_at": "2026-12-09T18:39:41Z",
+      "pushed_at": "2026-12-10T20:18:24Z",
       "starred_at": "2026-11-16T18:31:16Z",
       "archived": false,
       "fork": false,
@@ -958,7 +958,7 @@
       "html_url": "https://github.com/dgtlmoon/changedetection.io",
       "description": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan!",
       "language": "Python",
-      "stars": 36306,
+      "stars": 36322,
       "topics": [
         "back-in-stock",
         "change-alert",
@@ -981,7 +981,7 @@
         "website-monitoring",
         "website-watcher"
       ],
-      "pushed_at": "2026-12-07T03:27:24Z",
+      "pushed_at": "2026-12-10T20:31:43Z",
       "starred_at": "2026-11-19T20:41:20Z",
       "archived": false,
       "fork": false,
@@ -997,7 +997,7 @@
       "html_url": "https://github.com/dmtrKovalenko/fframes",
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
-      "stars": 6517,
+      "stars": 6604,
       "topics": [
         "agentic-ai",
         "motion-graphics",
@@ -1022,7 +1022,7 @@
       "html_url": "https://github.com/dream-num/univer",
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
-      "stars": 32599,
+      "stars": 32619,
       "topics": [
         "board",
         "collaboration",
@@ -1045,7 +1045,7 @@
         "workspace",
         "xlsx"
       ],
-      "pushed_at": "2026-12-09T12:54:17Z",
+      "pushed_at": "2026-12-10T16:47:35Z",
       "starred_at": "2026-10-31T00:50:30Z",
       "archived": false,
       "fork": false,
@@ -1063,7 +1063,7 @@
       "html_url": "https://github.com/Egonex-AI/Understand-Anything",
       "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
       "language": "TypeScript",
-      "stars": 95988,
+      "stars": 96102,
       "topics": [
         "antigravity-skills",
         "business-knowledge",
@@ -1099,7 +1099,7 @@
       "html_url": "https://github.com/every-app/open-seo",
       "description": "Open source alternative to Semrush and Ahrefs",
       "language": "TypeScript",
-      "stars": 30188,
+      "stars": 30283,
       "topics": [
         "backlink-analysis",
         "google-search-console-mcp",
@@ -1113,7 +1113,7 @@
         "seo-tools",
         "site-audit"
       ],
-      "pushed_at": "2026-12-07T21:16:24Z",
+      "pushed_at": "2026-12-09T19:57:54Z",
       "starred_at": "2026-11-15T12:11:03Z",
       "archived": false,
       "fork": false,
@@ -1129,7 +1129,7 @@
       "html_url": "https://github.com/feitangyuan/onetake",
       "description": "Motion films that never cut to the next slide: every beat grows out of the one before, one continuous camera, continuity measured by an oracle. Product launch films and feature demos, made with a coding agent.",
       "language": "Python",
-      "stars": 5068,
+      "stars": 5103,
       "topics": [
         "agent-skill",
         "animation",
@@ -1157,7 +1157,7 @@
       "html_url": "https://github.com/fishaudio/fish-audio-hermes",
       "description": "Your Hermes agent speaks and listens with Fish Audio: expressive voices in 80+ languages, voice design, live dictation.",
       "language": "Python",
-      "stars": 360,
+      "stars": 361,
       "topics": [
         "ai-agent",
         "fish-audio",
@@ -1186,7 +1186,7 @@
       "html_url": "https://github.com/frappe/erpnext",
       "description": "Free and Open Source Enterprise Resource Planning (ERP)",
       "language": "Python",
-      "stars": 42016,
+      "stars": 42043,
       "topics": [
         "accounting",
         "asset-management",
@@ -1205,7 +1205,7 @@
         "retail",
         "support"
       ],
-      "pushed_at": "2026-12-09T18:56:14Z",
+      "pushed_at": "2026-12-10T20:48:55Z",
       "starred_at": "2026-10-15T20:50:35Z",
       "archived": false,
       "fork": false,
@@ -1224,7 +1224,7 @@
       "html_url": "https://github.com/garrytan/gstack",
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "language": "TypeScript",
-      "stars": 143040,
+      "stars": 143377,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -1232,7 +1232,7 @@
         "code-review",
         "codex"
       ],
-      "pushed_at": "2026-12-09T18:57:30Z",
+      "pushed_at": "2026-12-10T20:39:28Z",
       "starred_at": "2026-10-15T21:15:22Z",
       "archived": false,
       "fork": false,
@@ -1250,7 +1250,7 @@
       "html_url": "https://github.com/Gen-Verse/RSI-Anything",
       "description": "RSI-Anything: Unlocking Recursive Self-Improvement with World Models",
       "language": "HTML",
-      "stars": 1238,
+      "stars": 1241,
       "topics": [
         "jepa",
         "llm-agents",
@@ -1274,14 +1274,14 @@
       "owner": "GitHubSecurityLab",
       "html_url": "https://github.com/GitHubSecurityLab/gh-secure",
       "description": "A GitHub CLI extension to enable security features on repositories following best practices from GitHub Security Lab.",
-      "language": "Shell",
-      "stars": 782,
+      "language": "Go",
+      "stars": 790,
       "topics": [
         "gh-extension",
         "security",
         "security-tools"
       ],
-      "pushed_at": "2026-10-02T16:00:42Z",
+      "pushed_at": "2026-12-10T19:03:22Z",
       "starred_at": "2026-10-15T20:24:58Z",
       "archived": false,
       "fork": false,
@@ -1300,7 +1300,7 @@
       "html_url": "https://github.com/gitleaks/gitleaks",
       "description": "Find secrets with Gitleaks 🔑",
       "language": "Go",
-      "stars": 31684,
+      "stars": 31712,
       "topics": [
         "ai-powered",
         "ci-cd",
@@ -1341,7 +1341,7 @@
       "html_url": "https://github.com/google-research/harness2",
       "description": "",
       "language": "Python",
-      "stars": 27636,
+      "stars": 27906,
       "topics": [],
       "pushed_at": "2026-11-02T02:17:27Z",
       "starred_at": "2026-10-20T19:29:05Z",
@@ -1361,7 +1361,7 @@
       "html_url": "https://github.com/google/artemis",
       "description": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark.",
       "language": "Python",
-      "stars": 18785,
+      "stars": 18894,
       "topics": [
         "ai-agents",
         "android",
@@ -1388,7 +1388,7 @@
       "html_url": "https://github.com/hcengineering/platform",
       "description": "Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion)",
       "language": "TypeScript",
-      "stars": 28297,
+      "stars": 28302,
       "topics": [
         "applicant-tracking-system",
         "chat-application",
@@ -1424,7 +1424,7 @@
       "html_url": "https://github.com/headroomlabs-ai/headroom",
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
       "language": "Python",
-      "stars": 81797,
+      "stars": 81843,
       "topics": [
         "agent",
         "ai",
@@ -1447,7 +1447,7 @@
         "tokens",
         "typescript"
       ],
-      "pushed_at": "2026-12-09T18:12:59Z",
+      "pushed_at": "2026-12-10T17:46:48Z",
       "starred_at": "2026-10-31T00:54:21Z",
       "archived": false,
       "fork": false,
@@ -1466,7 +1466,7 @@
       "html_url": "https://github.com/hieunc229/mailflare",
       "description": "Email and Workspace, open-source for Professionals and Teams",
       "language": "TypeScript",
-      "stars": 8963,
+      "stars": 9026,
       "topics": [
         "cloudflare",
         "cloudflare-workers",
@@ -1489,7 +1489,7 @@
       "html_url": "https://github.com/hugohe3/ppt-master",
       "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
       "language": "Python",
-      "stars": 83530,
+      "stars": 83766,
       "topics": [
         "ai-agent",
         "aippt",
@@ -1502,7 +1502,7 @@
         "slide",
         "slides"
       ],
-      "pushed_at": "2026-12-09T13:30:20Z",
+      "pushed_at": "2026-12-10T13:18:29Z",
       "starred_at": "2026-11-19T20:42:39Z",
       "archived": false,
       "fork": false,
@@ -1518,7 +1518,7 @@
       "html_url": "https://github.com/hypit-ai/hypit",
       "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
       "language": "TypeScript",
-      "stars": 32966,
+      "stars": 33111,
       "topics": [
         "agentic-ai",
         "ai",
@@ -1541,7 +1541,7 @@
         "video-editing",
         "video-generation"
       ],
-      "pushed_at": "2026-12-09T15:37:32Z",
+      "pushed_at": "2026-12-10T19:13:55Z",
       "starred_at": "2026-11-19T20:45:26Z",
       "archived": false,
       "fork": false,
@@ -1557,7 +1557,7 @@
       "html_url": "https://github.com/Imbad0202/academic-research-skills",
       "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
       "language": "Python",
-      "stars": 60228,
+      "stars": 60374,
       "topics": [
         "academic-pipeline",
         "academic-writing",
@@ -1568,7 +1568,7 @@
         "peer-review",
         "prompt-engineering"
       ],
-      "pushed_at": "2026-12-09T00:09:29Z",
+      "pushed_at": "2026-12-10T15:13:08Z",
       "starred_at": "2026-11-15T12:21:20Z",
       "archived": false,
       "fork": false,
@@ -1602,7 +1602,7 @@
       "html_url": "https://github.com/JCodesMore/ai-website-cloner-template",
       "description": "Clone any website with one command using AI coding agents",
       "language": "TypeScript",
-      "stars": 40938,
+      "stars": 40990,
       "topics": [
         "ai",
         "ai-agents",
@@ -1624,7 +1624,7 @@
         "web-scraping",
         "website-clone"
       ],
-      "pushed_at": "2026-12-09T07:31:07Z",
+      "pushed_at": "2026-12-10T07:31:32Z",
       "starred_at": "2026-11-19T20:42:03Z",
       "archived": false,
       "fork": false,
@@ -1661,7 +1661,7 @@
       "html_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
       "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
       "language": "Python",
-      "stars": 60088,
+      "stars": 60181,
       "topics": [
         "agent-skills",
         "ai-scientist",
@@ -1700,7 +1700,7 @@
       "html_url": "https://github.com/Kristories/awesome-guidelines",
       "description": "Programming style, best practices, and coding conventions.",
       "language": null,
-      "stars": 11320,
+      "stars": 11324,
       "topics": [
         "awesome",
         "awesome-guidelines",
@@ -1730,7 +1730,7 @@
       "html_url": "https://github.com/laramies/theHarvester",
       "description": "E-mails, subdomains and names Harvester - OSINT ",
       "language": "Python",
-      "stars": 18576,
+      "stars": 18588,
       "topics": [
         "blueteam",
         "discovery",
@@ -1761,7 +1761,7 @@
       "html_url": "https://github.com/libracoder/kiri",
       "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
       "language": "Rust",
-      "stars": 17048,
+      "stars": 17354,
       "topics": [
         "containers",
         "docker",
@@ -1771,7 +1771,7 @@
         "oci",
         "windows"
       ],
-      "pushed_at": "2026-12-07T18:00:11Z",
+      "pushed_at": "2026-12-10T18:45:55Z",
       "starred_at": "2026-11-16T19:01:11Z",
       "archived": false,
       "fork": false,
@@ -1787,7 +1787,7 @@
       "html_url": "https://github.com/madebymustafa/design-taste",
       "description": "24 open-source agent skills that turn taste into instructions — ten genre identities, each proven by a same-brief before/after demo",
       "language": "JavaScript",
-      "stars": 256,
+      "stars": 257,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -1824,7 +1824,7 @@
       "html_url": "https://github.com/makeplane/plane",
       "description": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
       "language": "TypeScript",
-      "stars": 64023,
+      "stars": 64086,
       "topics": [
         "boards",
         "bug-tracker",
@@ -1847,7 +1847,7 @@
         "vite",
         "work-management"
       ],
-      "pushed_at": "2026-12-09T18:05:42Z",
+      "pushed_at": "2026-12-10T19:54:49Z",
       "starred_at": "2026-10-15T20:48:50Z",
       "archived": false,
       "fork": false,
@@ -1865,7 +1865,7 @@
       "html_url": "https://github.com/microsoft/AI-For-Beginners",
       "description": "12 Weeks, 24 Lessons, AI for All!",
       "language": "Jupyter Notebook",
-      "stars": 71698,
+      "stars": 71719,
       "topics": [
         "ai",
         "artificial-intelligence",
@@ -1896,7 +1896,7 @@
       "html_url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
-      "stars": 494555,
+      "stars": 495627,
       "topics": [
         "agent-skills",
         "ai",
@@ -1919,7 +1919,7 @@
         "touhou",
         "typescript"
       ],
-      "pushed_at": "2026-12-09T18:52:57Z",
+      "pushed_at": "2026-12-10T20:50:20Z",
       "starred_at": "2026-10-15T20:35:37Z",
       "archived": false,
       "fork": false,
@@ -1937,7 +1937,7 @@
       "html_url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 82762,
+      "stars": 83196,
       "topics": [
         "agent-skills",
         "artificial-intelligence",
@@ -1960,7 +1960,7 @@
         "twitter",
         "youtube"
       ],
-      "pushed_at": "2026-12-09T06:35:59Z",
+      "pushed_at": "2026-12-10T15:10:02Z",
       "starred_at": "2026-10-15T21:16:35Z",
       "archived": false,
       "fork": false,
@@ -1979,7 +1979,7 @@
       "html_url": "https://github.com/NandhaKishorM/laya",
       "description": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
       "language": "Python",
-      "stars": 36272,
+      "stars": 36294,
       "topics": [
         "calibration",
         "classification",
@@ -1995,7 +1995,7 @@
         "typed-decisions",
         "zero-shot"
       ],
-      "pushed_at": "2026-12-07T18:46:58Z",
+      "pushed_at": "2026-12-09T20:44:28Z",
       "starred_at": "2026-10-31T00:51:13Z",
       "archived": false,
       "fork": false,
@@ -2013,13 +2013,13 @@
       "html_url": "https://github.com/NationalSecurityAgency/ghidra",
       "description": "Ghidra is a software reverse engineering (SRE) framework",
       "language": "Java",
-      "stars": 102581,
+      "stars": 102683,
       "topics": [
         "disassembler",
         "reverse-engineering",
         "software-analysis"
       ],
-      "pushed_at": "2026-12-09T16:53:38Z",
+      "pushed_at": "2026-12-10T14:11:36Z",
       "starred_at": "2026-10-15T20:35:43Z",
       "archived": false,
       "fork": false,
@@ -2037,7 +2037,7 @@
       "html_url": "https://github.com/nealbridges/VulnHunter",
       "description": "Agentic AI security scanner that hunts exploitable vulnerabilities like an adversary, proves them with executable PoCs, and fixes them test-first. A maintained fork of Capital One's VulnHunter, rebuilt for any agent harness.",
       "language": "Python",
-      "stars": 830,
+      "stars": 831,
       "topics": [
         "agent-harness",
         "agentic-ai",
@@ -2093,7 +2093,7 @@
       "html_url": "https://github.com/nicoverbruggen/libron",
       "description": "A manually tuned font revision of Readerly, with reduced and altered serifs, optimized for digital reading and e-readers. OFL licensed.",
       "language": "Python",
-      "stars": 2128,
+      "stars": 2138,
       "topics": [
         "e-reader",
         "font",
@@ -2118,7 +2118,7 @@
       "html_url": "https://github.com/Nutlope/hallmark",
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "language": "CSS",
-      "stars": 68897,
+      "stars": 69233,
       "topics": [],
       "pushed_at": "2026-11-11T11:56:16Z",
       "starred_at": "2026-07-24T16:56:29Z",
@@ -2139,14 +2139,14 @@
       "html_url": "https://github.com/oblien/openship",
       "description": "Self-hosted deployment platform",
       "language": "TypeScript",
-      "stars": 15521,
+      "stars": 15525,
       "topics": [
         "agents",
         "ai",
         "deployments",
         "self-hosted"
       ],
-      "pushed_at": "2026-12-09T14:05:12Z",
+      "pushed_at": "2026-12-10T04:48:03Z",
       "starred_at": "2026-11-01T03:22:39Z",
       "archived": false,
       "fork": false,
@@ -2162,7 +2162,7 @@
       "html_url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 335398,
+      "stars": 335955,
       "topics": [
         "ai",
         "brainstorming",
@@ -2173,7 +2173,7 @@
         "subagent-driven-development",
         "superpowers"
       ],
-      "pushed_at": "2026-12-08T22:02:13Z",
+      "pushed_at": "2026-12-10T19:44:25Z",
       "starred_at": "2026-10-15T21:03:59Z",
       "archived": false,
       "fork": false,
@@ -2191,7 +2191,7 @@
       "html_url": "https://github.com/oil-oil/oil-ui",
       "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
       "language": "Python",
-      "stars": 4504,
+      "stars": 4531,
       "topics": [
         "agent-skills",
         "ai-design",
@@ -2207,7 +2207,7 @@
         "ui-design",
         "ux-design"
       ],
-      "pushed_at": "2026-12-07T12:15:12Z",
+      "pushed_at": "2026-12-10T15:45:34Z",
       "starred_at": "2026-10-31T00:56:13Z",
       "archived": false,
       "fork": false,
@@ -2226,7 +2226,7 @@
       "html_url": "https://github.com/omerxx/dotfiles",
       "description": "My dotfiles synced from localhost and remote machines",
       "language": "Lua",
-      "stars": 3725,
+      "stars": 3728,
       "topics": [],
       "pushed_at": "2026-11-26T15:20:19Z",
       "starred_at": "2026-10-18T23:49:59Z",
@@ -2246,7 +2246,7 @@
       "html_url": "https://github.com/open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "language": "Svelte",
-      "stars": 160649,
+      "stars": 160751,
       "topics": [
         "ai",
         "llm",
@@ -2264,7 +2264,7 @@
         "ui",
         "webui"
       ],
-      "pushed_at": "2026-12-09T15:02:00Z",
+      "pushed_at": "2026-12-10T19:24:25Z",
       "starred_at": "2026-10-15T20:28:07Z",
       "archived": false,
       "fork": false,
@@ -2293,7 +2293,7 @@
         "skill-scanner",
         "skills-security"
       ],
-      "pushed_at": "2026-12-07T22:57:51Z",
+      "pushed_at": "2026-12-09T20:10:09Z",
       "starred_at": "2026-10-31T00:47:43Z",
       "archived": false,
       "fork": false,
@@ -2312,7 +2312,7 @@
       "html_url": "https://github.com/openpi-dev/openpi",
       "description": "The setup I use for pi. Changes a ton, don't recommend hard copying it, just a taste of what's possible with it",
       "language": "TypeScript",
-      "stars": 204,
+      "stars": 205,
       "topics": [],
       "pushed_at": "2026-11-28T02:13:06Z",
       "starred_at": "2026-10-15T20:26:38Z",
@@ -2332,7 +2332,7 @@
       "html_url": "https://github.com/OpenWhispr/openwhispr",
       "description": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
       "language": "JavaScript",
-      "stars": 12907,
+      "stars": 13016,
       "topics": [
         "ai",
         "anthropic",
@@ -2350,7 +2350,7 @@
         "whisper",
         "windows"
       ],
-      "pushed_at": "2026-12-09T18:49:14Z",
+      "pushed_at": "2026-12-10T20:45:20Z",
       "starred_at": "2026-11-15T12:13:15Z",
       "archived": false,
       "fork": false,
@@ -2366,7 +2366,7 @@
       "html_url": "https://github.com/opf/openproject",
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
       "language": "Ruby",
-      "stars": 18125,
+      "stars": 18163,
       "topics": [
         "agile-development",
         "angular",
@@ -2389,7 +2389,7 @@
         "timeline",
         "workflows"
       ],
-      "pushed_at": "2026-12-09T17:32:28Z",
+      "pushed_at": "2026-12-10T18:39:23Z",
       "starred_at": "2026-11-15T12:13:54Z",
       "archived": false,
       "fork": false,
@@ -2405,7 +2405,7 @@
       "html_url": "https://github.com/owasp-amass/amass",
       "description": "In-depth attack surface mapping and asset discovery",
       "language": "Go",
-      "stars": 15616,
+      "stars": 15622,
       "topics": [
         "attack-surfaces",
         "dns",
@@ -2421,7 +2421,7 @@
         "recon",
         "subdomain"
       ],
-      "pushed_at": "2026-12-09T18:03:35Z",
+      "pushed_at": "2026-12-10T16:04:04Z",
       "starred_at": "2026-10-15T20:29:03Z",
       "archived": false,
       "fork": false,
@@ -2439,7 +2439,7 @@
       "html_url": "https://github.com/PaddlePaddle/PaddleOCR",
       "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
       "language": "Python",
-      "stars": 94092,
+      "stars": 94157,
       "topics": [
         "ai4science",
         "chineseocr",
@@ -2471,7 +2471,7 @@
       "html_url": "https://github.com/paper-design/shaders",
       "description": "Zero-dependency canvas shaders that can be installed from npm or designed in Paper",
       "language": "TypeScript",
-      "stars": 4148,
+      "stars": 4157,
       "topics": [
         "react",
         "shaders",
@@ -2496,7 +2496,7 @@
       "html_url": "https://github.com/paperclipai/paperclip",
       "description": "The open-source app everyone uses to manage agents at work",
       "language": "TypeScript",
-      "stars": 120684,
+      "stars": 120921,
       "topics": [
         "acpx",
         "agent-orchestration",
@@ -2519,7 +2519,7 @@
         "project-management",
         "workflow-automation"
       ],
-      "pushed_at": "2026-12-09T18:55:34Z",
+      "pushed_at": "2026-12-10T20:48:25Z",
       "starred_at": "2026-10-15T20:46:45Z",
       "archived": false,
       "fork": false,
@@ -2537,7 +2537,7 @@
       "html_url": "https://github.com/pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
-      "stars": 124501,
+      "stars": 124979,
       "topics": [
         "agent-skills",
         "ai",
@@ -2545,7 +2545,7 @@
         "design",
         "slop"
       ],
-      "pushed_at": "2026-12-09T18:25:43Z",
+      "pushed_at": "2026-12-10T20:37:59Z",
       "starred_at": "2026-10-15T21:14:19Z",
       "archived": false,
       "fork": false,
@@ -2564,7 +2564,7 @@
       "html_url": "https://github.com/poteto/hiring-without-whiteboards",
       "description": "⭐️  Companies that don't have a broken hiring process",
       "language": "JavaScript",
-      "stars": 54024,
+      "stars": 54054,
       "topics": [
         "airtable",
         "hiring",
@@ -2592,7 +2592,7 @@
       "html_url": "https://github.com/practical-tutorials/project-based-learning",
       "description": "Curated list of project-based tutorials",
       "language": "Python",
-      "stars": 291282,
+      "stars": 291339,
       "topics": [
         "beginner-project",
         "cpp",
@@ -2621,7 +2621,7 @@
       "html_url": "https://github.com/projectdiscovery/nuclei",
       "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
       "language": "Go",
-      "stars": 33659,
+      "stars": 33693,
       "topics": [
         "attack-surface",
         "cve-scanner",
@@ -2635,7 +2635,7 @@
         "vulnerability-detection",
         "vulnerability-scanner"
       ],
-      "pushed_at": "2026-12-09T18:53:31Z",
+      "pushed_at": "2026-12-10T20:37:25Z",
       "starred_at": "2026-10-15T20:28:56Z",
       "archived": false,
       "fork": false,
@@ -2653,7 +2653,7 @@
       "html_url": "https://github.com/prowler-cloud/prowler",
       "description": "Prowler is the world’s most widely used open-source cloud security platform that automates security and compliance across any cloud environment.",
       "language": "Python",
-      "stars": 15420,
+      "stars": 15429,
       "topics": [
         "aws",
         "azure",
@@ -2676,7 +2676,7 @@
         "security-hardening",
         "security-tools"
       ],
-      "pushed_at": "2026-12-09T18:42:25Z",
+      "pushed_at": "2026-12-10T20:43:41Z",
       "starred_at": "2026-10-15T20:29:38Z",
       "archived": false,
       "fork": false,
@@ -2724,27 +2724,32 @@
       "name": "repowise",
       "owner": "repowise-dev",
       "html_url": "https://github.com/repowise-dev/repowise",
-      "description": "Codebase intelligence for AI and humans: code health scores, auto-generated docs, git analytics, dead code detection, and architectural decisions via MCP.",
+      "description": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.",
       "language": "Python",
-      "stars": 8571,
+      "stars": 8578,
       "topics": [
-        "ai",
+        "agentic-coding",
+        "claude-code",
         "code-complexity",
         "code-health",
         "code-intelligence",
         "code-quality",
+        "code-review",
+        "coding-agents",
+        "context-engineering",
+        "cursor",
         "dead-code",
-        "developer-tools",
         "documentation",
         "git-analytics",
         "mcp",
-        "open-source",
-        "python",
+        "mcp-server",
+        "profiling",
         "refactoring",
+        "sentry",
         "static-analysis",
         "technical-debt"
       ],
-      "pushed_at": "2026-12-09T17:10:54Z",
+      "pushed_at": "2026-12-10T18:27:50Z",
       "starred_at": "2026-10-15T20:44:45Z",
       "archived": false,
       "fork": false,
@@ -2763,7 +2768,7 @@
       "html_url": "https://github.com/ruvnet/ruflo",
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "language": "TypeScript",
-      "stars": 83734,
+      "stars": 84028,
       "topics": [
         "agent-memory",
         "agent-orchestration",
@@ -2786,7 +2791,7 @@
         "typescript",
         "vector-search"
       ],
-      "pushed_at": "2026-12-09T17:06:00Z",
+      "pushed_at": "2026-12-10T15:41:52Z",
       "starred_at": "2026-10-15T21:05:44Z",
       "archived": false,
       "fork": false,
@@ -2804,7 +2809,7 @@
       "html_url": "https://github.com/scadastrangelove/awesome-ai-security-tools",
       "description": "A curated list of public-source, research, and commercial tools for AI security and AI-assisted cybersecurity — autotriage, agent security, AI/ML supply chain, pentest agents, AI SAST, LLM-driven fuzzing, threat intelligence, SOC/SIEM triage, reverse engineering, LLM red-teaming, and more.",
       "language": "Python",
-      "stars": 1804,
+      "stars": 1808,
       "topics": [
         "agentic-ai",
         "agents",
@@ -2833,7 +2838,7 @@
       "html_url": "https://github.com/sheprd-labs/sheprd",
       "description": "Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.",
       "language": "Rust",
-      "stars": 2416,
+      "stars": 2426,
       "topics": [
         "ai-agents",
         "desktop-app",
@@ -2845,7 +2850,7 @@
         "rust",
         "terminal"
       ],
-      "pushed_at": "2026-12-09T18:26:36Z",
+      "pushed_at": "2026-12-10T18:56:02Z",
       "starred_at": "2026-10-15T21:11:55Z",
       "archived": false,
       "fork": false,
@@ -2861,7 +2866,7 @@
       "html_url": "https://github.com/smicallef/spiderfoot",
       "description": "SpiderFoot automates OSINT for threat intelligence and mapping your attack surface.",
       "language": "Python",
-      "stars": 25354,
+      "stars": 25389,
       "topics": [
         "attacksurface",
         "cti",
@@ -2901,7 +2906,7 @@
       "html_url": "https://github.com/soxoj/maigret",
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 6K websites",
       "language": "Python",
-      "stars": 41749,
+      "stars": 41796,
       "topics": [
         "cli",
         "cybersecurity",
@@ -2924,7 +2929,7 @@
         "socmint",
         "username"
       ],
-      "pushed_at": "2026-12-09T15:04:28Z",
+      "pushed_at": "2026-12-10T10:32:54Z",
       "starred_at": "2026-10-28T11:06:13Z",
       "archived": false,
       "fork": false,
@@ -2942,7 +2947,7 @@
       "html_url": "https://github.com/superdesigndev/superdesign-skill",
       "description": "The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: npx skills add superdesigndev/superdesign-skill. Powered by superdesign.dev",
       "language": "JavaScript",
-      "stars": 1130,
+      "stars": 1134,
       "topics": [
         "agent-skills",
         "ai-design",
@@ -2977,7 +2982,7 @@
       "html_url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
       "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
       "language": "TypeScript",
-      "stars": 31424,
+      "stars": 31444,
       "topics": [
         "agent",
         "ai-agent",
@@ -2989,7 +2994,7 @@
         "openclaw-plugin",
         "vector-search"
       ],
-      "pushed_at": "2026-12-09T14:10:21Z",
+      "pushed_at": "2026-12-10T14:10:44Z",
       "starred_at": "2026-10-15T20:18:44Z",
       "archived": false,
       "fork": false,
@@ -3007,9 +3012,9 @@
       "html_url": "https://github.com/THU-MAIC/OpenMAIC",
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "language": "TypeScript",
-      "stars": 46499,
+      "stars": 46688,
       "topics": [],
-      "pushed_at": "2026-12-09T18:46:41Z",
+      "pushed_at": "2026-12-10T20:37:51Z",
       "starred_at": "2026-11-15T12:20:28Z",
       "archived": false,
       "fork": false,
@@ -3025,7 +3030,7 @@
       "html_url": "https://github.com/trycompai/crm",
       "description": "Comp AI CRM is an open source, CRM designed for AI agents. Agentic-first CRM.",
       "language": "TypeScript",
-      "stars": 12404,
+      "stars": 12414,
       "topics": [],
       "pushed_at": "2026-11-01T22:51:10Z",
       "starred_at": "2026-11-19T20:40:27Z",
@@ -3043,7 +3048,7 @@
       "html_url": "https://github.com/trycua/cua",
       "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "language": "Rust",
-      "stars": 35241,
+      "stars": 35381,
       "topics": [
         "agent",
         "ai-agent",
@@ -3064,7 +3069,7 @@
         "windows",
         "windows-sandbox"
       ],
-      "pushed_at": "2026-12-09T18:57:23Z",
+      "pushed_at": "2026-12-10T20:50:29Z",
       "starred_at": "2026-10-15T20:35:28Z",
       "archived": false,
       "fork": false,
@@ -3082,7 +3087,7 @@
       "html_url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
-      "stars": 106775,
+      "stars": 107388,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -3105,7 +3110,7 @@
         "system-design",
         "visualization"
       ],
-      "pushed_at": "2026-12-09T15:34:55Z",
+      "pushed_at": "2026-12-10T01:53:08Z",
       "starred_at": "2026-10-15T20:35:46Z",
       "archived": false,
       "fork": false,
@@ -3124,7 +3129,7 @@
       "html_url": "https://github.com/ui-layouts/uilayouts",
       "description": "UI Layouts isn’t just a library. It’s your complete front-end universe with components, effects, design tools, and ready-to-use blocks, everything you need to build modern interfaces, faster.",
       "language": "TypeScript",
-      "stars": 3903,
+      "stars": 3904,
       "topics": [
         "accordion-component",
         "animated-tabs",
@@ -3147,7 +3152,7 @@
         "spotlight",
         "tailwindcss"
       ],
-      "pushed_at": "2026-12-08T22:24:27Z",
+      "pushed_at": "2026-12-09T20:45:25Z",
       "starred_at": "2026-10-15T20:32:10Z",
       "archived": false,
       "fork": false,
@@ -3165,7 +3170,7 @@
       "html_url": "https://github.com/usekaneo/kaneo",
       "description": "⚡ Project management that doesn't become the project. Boards, Gantt charts, and GitHub integration. Self-host it or use Kaneo Cloud.",
       "language": "TypeScript",
-      "stars": 10020,
+      "stars": 10028,
       "topics": [
         "hono",
         "issue-management",
@@ -3179,7 +3184,7 @@
         "self-hosted",
         "typescript"
       ],
-      "pushed_at": "2026-12-08T16:34:57Z",
+      "pushed_at": "2026-12-10T19:42:15Z",
       "starred_at": "2026-08-01T22:39:34Z",
       "archived": false,
       "fork": false,
@@ -3197,7 +3202,7 @@
       "html_url": "https://github.com/usestrix/strix",
       "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
       "language": "Python",
-      "stars": 79753,
+      "stars": 79902,
       "topics": [
         "agents",
         "ai-hacking",
@@ -3220,7 +3225,7 @@
         "security",
         "security-automation"
       ],
-      "pushed_at": "2026-12-08T18:37:04Z",
+      "pushed_at": "2026-12-10T08:10:20Z",
       "starred_at": "2026-10-15T20:40:34Z",
       "archived": false,
       "fork": false,
@@ -3238,7 +3243,7 @@
       "html_url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars": 138046,
+      "stars": 138647,
       "topics": [
         "awesome-list",
         "design-md",
@@ -3268,7 +3273,7 @@
       "html_url": "https://github.com/wazuh/wazuh",
       "description": "Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads.",
       "language": "C++",
-      "stars": 18162,
+      "stars": 18178,
       "topics": [
         "cloud-security",
         "compliance",
@@ -3291,7 +3296,7 @@
         "wazuh",
         "xdr"
       ],
-      "pushed_at": "2026-12-09T18:57:27Z",
+      "pushed_at": "2026-12-10T20:48:22Z",
       "starred_at": "2026-10-15T20:29:15Z",
       "archived": false,
       "fork": false,
@@ -3330,7 +3335,7 @@
       "html_url": "https://github.com/wheresryan22/anatomy",
       "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
       "language": "JavaScript",
-      "stars": 30979,
+      "stars": 31097,
       "topics": [
         "agent-skill",
         "open-source",
@@ -3355,7 +3360,7 @@
       "html_url": "https://github.com/wide-trace/open-higgsfield",
       "description": "A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.",
       "language": "TypeScript",
-      "stars": 7995,
+      "stars": 8078,
       "topics": [],
       "pushed_at": "2026-09-17T01:53:26Z",
       "starred_at": "2026-11-15T12:10:24Z",
@@ -3373,7 +3378,7 @@
       "html_url": "https://github.com/yifanzhang-pro/recurrent-looped-tranformer",
       "description": "Official Project Page for Recurrent Looped Transformer (RLT) (https://arxiv.org/abs/2610.07591)",
       "language": "HTML",
-      "stars": 1164,
+      "stars": 1165,
       "topics": [],
       "pushed_at": "2026-12-07T19:07:25Z",
       "starred_at": "2026-10-28T11:02:10Z",
@@ -3393,7 +3398,7 @@
       "html_url": "https://github.com/zhaochenyang20/Awesome-ML-SYS-Tutorial",
       "description": "My learning notes for ML SYS.",
       "language": "HTML",
-      "stars": 7753,
+      "stars": 7758,
       "topics": [],
       "pushed_at": "2026-12-09T09:40:33Z",
       "starred_at": "2026-10-15T21:12:17Z",
@@ -3407,5 +3412,5 @@
       "note": null
     }
   ],
-  "generated_at": "2026-12-09T18:58:18.867Z"
+  "generated_at": "2026-12-10T20:54:12.168Z"
 }
