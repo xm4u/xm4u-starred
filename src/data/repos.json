@@ -460,7 +460,7 @@
       "html_url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 51347,
+      "stars": 51348,
       "topics": [
         "ai",
         "ai-agents",
@@ -1923,7 +1923,7 @@
         "touhou",
         "typescript"
       ],
-      "pushed_at": "2026-12-24T14:21:27Z",
+      "pushed_at": "2026-12-24T14:22:56Z",
       "starred_at": "2026-10-15T20:35:37Z",
       "archived": false,
       "fork": false,
@@ -3312,7 +3312,7 @@
       "html_url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars": 145558,
+      "stars": 145559,
       "topics": [
         "awesome-list",
         "design-md",
@@ -3481,5 +3481,5 @@
       "note": null
     }
   ],
-  "generated_at": "2026-12-24T14:22:33.533Z"
+  "generated_at": "2026-12-24T14:22:58.446Z"
 }
