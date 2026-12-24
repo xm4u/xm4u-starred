@@ -9,7 +9,7 @@
       "html_url": "https://github.com/0x4m4/hexstrike-ai",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
-      "stars": 16651,
+      "stars": 16652,
       "topics": [
         "0x4m4",
         "ai",
@@ -117,7 +117,7 @@
       "html_url": "https://github.com/addyosmani/agent-skills",
       "description": "Production-grade engineering skills for AI coding agents.",
       "language": "JavaScript",
-      "stars": 126580,
+      "stars": 126583,
       "topics": [
         "agent-skills",
         "antigravity",
@@ -144,7 +144,7 @@
       "html_url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
-      "stars": 327700,
+      "stars": 327702,
       "topics": [
         "ai-agents",
         "anthropic",
@@ -364,7 +364,7 @@
       "html_url": "https://github.com/avelino/awesome-go",
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
-      "stars": 201518,
+      "stars": 201519,
       "topics": [
         "awesome",
         "awesome-list",
@@ -433,7 +433,7 @@
       "html_url": "https://github.com/ayghri/i-have-adhd",
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "language": "Python",
-      "stars": 67645,
+      "stars": 67646,
       "topics": [
         "adhd",
         "claude-",
@@ -700,7 +700,7 @@
       "html_url": "https://github.com/cloudflare/security-audit-skill",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
-      "stars": 89991,
+      "stars": 89992,
       "topics": [],
       "pushed_at": "2026-12-17T12:50:39Z",
       "starred_at": "2026-10-28T11:05:01Z",
@@ -799,7 +799,7 @@
       "html_url": "https://github.com/D4Vinci/Scrapling",
       "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
       "language": "Python",
-      "stars": 110462,
+      "stars": 110463,
       "topics": [
         "ai",
         "ai-scraping",
@@ -879,7 +879,7 @@
       "html_url": "https://github.com/debpalash/VoiceStudio",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
-      "stars": 135022,
+      "stars": 135024,
       "topics": [
         "ai",
         "audiobook",
@@ -901,7 +901,7 @@
         "voicestudio",
         "workflow"
       ],
-      "pushed_at": "2026-12-24T13:59:18Z",
+      "pushed_at": "2026-12-24T14:14:17Z",
       "starred_at": "2026-10-15T20:27:17Z",
       "archived": false,
       "fork": false,
@@ -1021,7 +1021,7 @@
       "html_url": "https://github.com/dmtrKovalenko/fframes",
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
-      "stars": 7684,
+      "stars": 7686,
       "topics": [
         "agentic-ai",
         "motion-graphics",
@@ -1329,7 +1329,7 @@
       "html_url": "https://github.com/google-research/harness2",
       "description": "",
       "language": "Python",
-      "stars": 33168,
+      "stars": 33170,
       "topics": [],
       "pushed_at": "2026-11-02T02:17:27Z",
       "starred_at": "2026-10-20T19:29:05Z",
@@ -1349,7 +1349,7 @@
       "html_url": "https://github.com/google/artemis",
       "description": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark.",
       "language": "Python",
-      "stars": 19479,
+      "stars": 19480,
       "topics": [
         "ai-agents",
         "android",
@@ -1454,7 +1454,7 @@
       "html_url": "https://github.com/hugohe3/ppt-master",
       "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
       "language": "Python",
-      "stars": 86696,
+      "stars": 86697,
       "topics": [
         "ai-agent",
         "aippt",
@@ -1483,7 +1483,7 @@
       "html_url": "https://github.com/hypit-ai/hypit",
       "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
       "language": "TypeScript",
-      "stars": 33433,
+      "stars": 33434,
       "topics": [
         "agentic-ai",
         "ai",
@@ -1522,7 +1522,7 @@
       "html_url": "https://github.com/Imbad0202/academic-research-skills",
       "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
       "language": "Python",
-      "stars": 61701,
+      "stars": 61702,
       "topics": [
         "academic-pipeline",
         "academic-writing",
@@ -1762,7 +1762,7 @@
       "html_url": "https://github.com/libracoder/kiri",
       "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share your containers",
       "language": "Rust",
-      "stars": 18916,
+      "stars": 18917,
       "topics": [
         "containers",
         "docker",
@@ -1897,7 +1897,7 @@
       "html_url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
-      "stars": 509552,
+      "stars": 509555,
       "topics": [
         "agent-skills",
         "ai",
@@ -1920,7 +1920,7 @@
         "touhou",
         "typescript"
       ],
-      "pushed_at": "2026-12-24T14:11:33Z",
+      "pushed_at": "2026-12-24T14:16:18Z",
       "starred_at": "2026-10-15T20:35:37Z",
       "archived": false,
       "fork": false,
@@ -1938,7 +1938,7 @@
       "html_url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 87273,
+      "stars": 87274,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -2119,7 +2119,7 @@
       "html_url": "https://github.com/Nutlope/hallmark",
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "language": "CSS",
-      "stars": 72485,
+      "stars": 72486,
       "topics": [],
       "pushed_at": "2026-11-11T11:56:16Z",
       "starred_at": "2026-07-24T16:56:29Z",
@@ -2163,7 +2163,7 @@
       "html_url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 343162,
+      "stars": 343163,
       "topics": [
         "ai",
         "brainstorming",
@@ -2247,7 +2247,7 @@
       "html_url": "https://github.com/open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "language": "Svelte",
-      "stars": 161935,
+      "stars": 161936,
       "topics": [
         "ai",
         "llm",
@@ -2390,7 +2390,7 @@
         "timeline",
         "workflows"
       ],
-      "pushed_at": "2026-12-24T12:07:50Z",
+      "pushed_at": "2026-12-24T14:15:08Z",
       "starred_at": "2026-11-15T12:13:54Z",
       "archived": false,
       "fork": false,
@@ -2440,7 +2440,7 @@
       "html_url": "https://github.com/PaddlePaddle/PaddleOCR",
       "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
       "language": "Python",
-      "stars": 94923,
+      "stars": 94924,
       "topics": [
         "ai4science",
         "chineseocr",
@@ -2497,7 +2497,7 @@
       "html_url": "https://github.com/paperclipai/paperclip",
       "description": "The open-source app everyone uses to manage agents at work",
       "language": "TypeScript",
-      "stars": 124090,
+      "stars": 124092,
       "topics": [
         "acpx",
         "agent-orchestration",
@@ -2520,7 +2520,7 @@
         "project-management",
         "workflow-automation"
       ],
-      "pushed_at": "2026-12-24T14:04:04Z",
+      "pushed_at": "2026-12-24T14:13:17Z",
       "starred_at": "2026-10-15T20:46:45Z",
       "archived": false,
       "fork": false,
@@ -2538,7 +2538,7 @@
       "html_url": "https://github.com/pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
-      "stars": 130441,
+      "stars": 130442,
       "topics": [
         "agent-skills",
         "ai",
@@ -2565,7 +2565,7 @@
       "html_url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 110458,
+      "stars": 110459,
       "topics": [
         "agent-orchestration",
         "agents",
@@ -2576,7 +2576,7 @@
         "code",
         "vibe-coding"
       ],
-      "pushed_at": "2026-12-24T14:12:04Z",
+      "pushed_at": "2026-12-24T14:14:44Z",
       "starred_at": "2026-12-13T22:40:05Z",
       "archived": false,
       "fork": false,
@@ -2777,7 +2777,7 @@
         "static-analysis",
         "technical-debt"
       ],
-      "pushed_at": "2026-12-24T14:11:55Z",
+      "pushed_at": "2026-12-24T14:14:35Z",
       "starred_at": "2026-10-15T20:44:45Z",
       "archived": false,
       "fork": false,
@@ -3115,7 +3115,7 @@
       "html_url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
-      "stars": 113838,
+      "stars": 113839,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -3198,7 +3198,7 @@
       "html_url": "https://github.com/unclecode/crawl4ai",
       "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
       "language": "Python",
-      "stars": 89373,
+      "stars": 89371,
       "topics": [
         "ai",
         "ai-agents",
@@ -3265,7 +3265,7 @@
       "html_url": "https://github.com/usestrix/strix",
       "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
       "language": "Python",
-      "stars": 81992,
+      "stars": 81993,
       "topics": [
         "agents",
         "ai-hacking",
@@ -3306,7 +3306,7 @@
       "html_url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars": 145551,
+      "stars": 145553,
       "topics": [
         "awesome-list",
         "design-md",
@@ -3398,7 +3398,7 @@
       "html_url": "https://github.com/wheresryan22/anatomy",
       "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
       "language": "JavaScript",
-      "stars": 32973,
+      "stars": 32975,
       "topics": [
         "agent-skill",
         "open-source",
@@ -3423,7 +3423,7 @@
       "html_url": "https://github.com/wide-trace/open-higgsfield",
       "description": "A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.",
       "language": "TypeScript",
-      "stars": 12679,
+      "stars": 12678,
       "topics": [],
       "pushed_at": "2026-09-17T01:53:26Z",
       "starred_at": "2026-11-15T12:10:24Z",
@@ -3475,5 +3475,5 @@
       "note": null
     }
   ],
-  "generated_at": "2026-12-24T14:12:41.319Z"
+  "generated_at": "2026-12-24T14:16:28.868Z"
 }
