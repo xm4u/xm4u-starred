@@ -14,6 +14,7 @@ const vite = await createServer({
 const filter = await vite.ssrLoadModule('/src/lib/filter.ts')
 const url = await vite.ssrLoadModule('/src/lib/filter-url.ts')
 const history = await vite.ssrLoadModule('/src/lib/filter-history.ts')
+const format = await vite.ssrLoadModule('/src/lib/format.ts')
 const { DEFAULT_FILTERS } = await vite.ssrLoadModule('/src/lib/types.ts')
 
 const repo = (name, extra = {}) => ({
@@ -128,6 +129,14 @@ try {
   })
   test('classifier recognizes descriptions and diacritics', () => {
     assert.equal(classify({ name: 'tool', full_name: 'x/tool', description: 'A seguridad security scanner', topics: [] }, categories), 'seguridad')
+  })
+  test('classifier treats short keywords literally', () => {
+    const custom = [{ slug: 'terminal', topics: [], keywords: ['c++'] }]
+    assert.equal(classify({ name: 'a c++ tool', full_name: 'x/a', topics: [] }, custom), 'terminal')
+  })
+  test('compact numbers never show a thousand thousands', () => {
+    assert.equal(format.compactNumber(999_499, 'en'), '999k')
+    assert.equal(format.compactNumber(999_950, 'en'), '1M')
   })
 } finally {
   // Close after all registered tests have completed.

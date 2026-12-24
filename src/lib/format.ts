@@ -1,6 +1,6 @@
 export function compactNumber(value: number, locale: string): string {
   if (value < 1000) return new Intl.NumberFormat(locale).format(value)
-  const divisor = value >= 1_000_000 ? 1_000_000 : 1000
+  const divisor = value >= 999_500 ? 1_000_000 : 1000
   const suffix = divisor === 1_000_000 ? 'M' : 'k'
   const scaled = value / divisor
   const digits = scaled >= 100 ? 0 : 1

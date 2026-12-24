@@ -4,7 +4,8 @@ export const normalize = (value) =>
 function matches(text, needle) {
   if (!needle) return false
   if (needle.length <= 3) {
-    return new RegExp(`(^|[^a-z0-9])${needle}([^a-z0-9]|$)`, 'i').test(text)
+    const escaped = needle.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+    return new RegExp(`(^|[^a-z0-9])${escaped}([^a-z0-9]|$)`, 'i').test(text)
   }
   return text.includes(needle)
 }

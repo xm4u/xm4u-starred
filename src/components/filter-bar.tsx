@@ -49,9 +49,13 @@ export function FilterBar({
   const [sheetOpen, setSheetOpen] = useState(false)
   const active = activeFilterCount(filters)
 
-  useEffect(() => {
+  // Sync the input when the applied query changes (Back/Forward, reset),
+  // adjusting state during render instead of in an effect.
+  const [appliedQuery, setAppliedQuery] = useState(filters.q)
+  if (filters.q !== appliedQuery) {
+    setAppliedQuery(filters.q)
     setQuery(filters.q)
-  }, [filters.q])
+  }
 
   useEffect(() => {
     const timer = window.setTimeout(() => {
@@ -77,6 +81,12 @@ export function FilterBar({
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
   }, [])
+
+  // Also drop text still waiting for the debounce, so it is not re-applied.
+  const clearAll = () => {
+    setQuery('')
+    clearFilters()
+  }
 
   const toggleCategory = (category: CategorySlug) => {
     setFilters((previous) => ({
@@ -205,7 +215,7 @@ export function FilterBar({
                   />
                 </div>
                 <SheetFooter className="border-t p-4">
-                  <Button variant="outline" className="w-full" onClick={clearFilters}>
+                  <Button variant="outline" className="w-full" onClick={clearAll}>
                     <span className="font-mono text-xs">{t('filters.clearAll')}</span>
                   </Button>
                 </SheetFooter>
@@ -217,7 +227,7 @@ export function FilterBar({
             <Button
               variant="ghost"
               size="sm"
-              onClick={clearFilters}
+              onClick={clearAll}
               className="hidden gap-1.5 font-mono text-xs text-muted-foreground lg:inline-flex"
             >
               <X className="size-3.5" />

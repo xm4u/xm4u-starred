@@ -1,7 +1,7 @@
 import { Monitor, Moon, Sun } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 
-import { useTheme } from '@/components/theme-provider'
+import { useTheme } from '@/hooks/use-theme'
 import { Button } from '@/components/ui/button'
 import {
   DropdownMenu,
